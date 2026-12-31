@@ -1,3 +1,14 @@
+> ## ⚠️ Attribution — not my original work
+>
+> This repository is **based on the upstream project
+> [purplebean/kmip-adapter](https://github.com/purplebean/kmip-adapter)** and is kept here for
+> study and reference only. The design and implementation are the work of the upstream author(s),
+> not of this account's owner.
+>
+> It is distributed under the **GNU Lesser General Public License v3.0** (see [LICENSE](LICENSE));
+> those terms are preserved in full. If you are reviewing my own engineering work, please see my
+> other repositories instead of this one.
+
 # KMIP Adapter
 
 [![Java 21](https://img.shields.io/badge/Java-21-orange.svg)](https://openjdk.java.net/projects/jdk/21/)

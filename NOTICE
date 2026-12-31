@@ -1,0 +1,9 @@
+This repository is based on the upstream project purplebean/kmip-adapter
+(https://github.com/purplebean/kmip-adapter).
+
+It is NOT the original work of the owner of this GitHub account. It is retained
+for study and reference. All credit for the design and implementation belongs to
+the upstream author(s).
+
+The project is licensed under the GNU Lesser General Public License v3.0 (LGPL-3.0).
+See the LICENSE file. These licensing terms are preserved.
